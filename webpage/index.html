@@ -1,13 +1,244 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>การบ้านของฉัน</title>
+  <title>EVOLUTION WORLD – วิวัฒนาการของสัตว์ จากอดีตถึงปัจจุบัน</title>
+  <meta name="description" content="พิพิธภัณฑ์วิวัฒนาการสัตว์ออนไลน์ สำหรับนักเรียนระดับมัธยมปลาย">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>การบ้านของฉัน</h1>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">EVOLUTION WORLD</h1>
+      <p class="site-tagline">วิวัฒนาการของสัตว์ จากอดีตถึงปัจจุบัน</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false">
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        เมนู
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#home">หน้าแรก</a></li>
+        <li><a href="#categories">หมวดหมู่สัตว์</a></li>
+        <li><a href="#explore">สำรวจสัตว์</a></li>
+        <li><a href="#evolution">ประวัติวิวัฒนาการ</a></li>
+        <li><a href="#timeline">ไทม์ไลน์</a></li>
+        <li><a href="#quiz">แบบทดสอบ</a></li>
+        <li><a href="#about">เกี่ยวกับเรา</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <h2 class="hero-title">พิพิธภัณฑ์วิวัฒนาการสัตว์ออนไลน์</h2>
+        <p class="hero-text">
+          สำรวจการเปลี่ยนแปลงของสัตว์ตั้งแต่ยุคดึกดำบรรพ์จนถึงปัจจุบัน
+          พร้อมหลักฐานทางฟอสซิล ไทม์ไลน์ทางธรณีกาล
+          และแบบทดสอบความรู้ สำหรับนักเรียนระดับมัธยมปลาย
+        </p>
+        <a class="btn" href="#categories">เริ่มสำรวจ</a>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">หมวดหมู่สัตว์</h2>
+        <p class="section-text">
+          สัตว์ทั้ง 7 หมวดหมู่ในพิพิธภัณฑ์ ครอบคลุมตั้งแต่สัตว์ในปัจจุบัน
+          ไปจนถึงสัตว์ยุคดึกดำบรรพ์และสัตว์ที่สูญพันธุ์ไปแล้ว
+        </p>
+        <div class="category-grid">
+          <article class="category-card">
+            <h3>สัตว์เลี้ยงลูกด้วยนม</h3>
+            <span class="category-en">Mammals</span>
+            <p>มีกระดูกสันหลัง เลี้ยงลูกด้วยนม มีขนปกคลุมร่างกาย และคงอุณหภูมิภายในให้คงที่ เช่น ช้าง วาฬ เสือ</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์ปีก</h3>
+            <span class="category-en">Birds</span>
+            <p>มีขนนกปกคลุมร่างกาย ปีกสำหรับบิน และปอกซับซ้อนช่วยหายใจอย่างมีประสิทธิภาพ เช่น นกอินทรี นกเพนกวิน</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์เลื้อยคลาน</h3>
+            <span class="category-en">Reptiles</span>
+            <p>มีผิวหนังแห้งปกคลุมด้วยเกล็ด ออกลูกเป็นไข่บนบก และเป็นสัตว์เลือดเย็น เช่น จระเข้ งู เต่า</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์สะเทินน้ำสะเทินบก</h3>
+            <span class="category-en">Amphibians</span>
+            <p>มีผิวหนังเปียก ใช้ชีวิตได้ทั้งในน้ำและบนบก ลูกอ่อนเปลี่ยนรูปร่างก่อนโตเต็มวัย เช่น กบ ซาลาแมนเดอร์</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์น้ำ</h3>
+            <span class="category-en">Fish &amp; Aquatic Animals</span>
+            <p>อาศัยอยู่ในน้ำ หายใจด้วยเหงือก เคลื่อนไหวด้วยครีบและหาง เช่น ปลาฉลาม ปลากระเบน</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์ไม่มีกระดูกสันหลัง</h3>
+            <span class="category-en">Invertebrates</span>
+            <p>ไม่มีกระดูกสันหลัง เป็นกลุ่มสัตว์ที่มีจำนวนชนิดมากที่สุดบนโลก เช่น แมลง หอย ปลาหมึก</p>
+          </article>
+          <article class="category-card">
+            <h3>สัตว์ดึกดำบรรพ์และสัตว์สูญพันธุ์</h3>
+            <span class="category-en">Prehistoric &amp; Extinct Animals</span>
+            <p>สัตว์โบราณที่รู้จักผ่านหลักฐานฟอสซิล และสัตว์ที่สูญพันธุ์ไปจากโลกแล้ว เช่น ไดโนเสาร์ นกโดโด ช้างแมมมอธ</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="explore" class="section section-green">
+      <div class="container">
+        <h2 class="section-title">สำรวจสัตว์</h2>
+        <p class="section-text">
+          คลังข้อมูลสัตว์ทั้งหมด 40 ชนิด จาก 7 หมวดหมู่
+          ค้นหาชื่อสัตว์ เลือกหมวดหมู่ และกดการ์ดเพื่อดูรายละเอียดและข้อมูลวิวัฒนาการ
+        </p>
+        <div class="animal-toolbar" id="animal-toolbar">
+          <input
+            type="search"
+            id="animal-search"
+            class="animal-search"
+            placeholder="ค้นหาชื่อสัตว์ เช่น ช้าง เพนกวิน ปลาฉลาม"
+            aria-label="ค้นหาชื่อสัตว์"
+          >
+          <span id="animal-count" class="animal-count"></span>
+        </div>
+        <div id="animal-filters" class="animal-filters" role="group" aria-label="เลือกหมวดหมู่สัตว์"></div>
+        <div id="animal-grid" class="animal-grid"></div>
+        <div id="animal-detail" class="animal-detail" hidden></div>
+      </div>
+    </section>
+
+    <section id="evolution" class="section">
+      <div class="container">
+        <h2 class="section-title">หลักฐานทางวิวัฒนาการ</h2>
+        <p class="section-text">
+          หลักฐานทั้ง 5 ประเภทที่นักวิทยาศาสตร์ใช้พิสูจน์วิวัฒนาการ
+          กดการ์ดเพื่อดูความหมาย หลักการ ตัวอย่างจริง
+          และภาพเปรียบเทียบสิ่งมีชีวิตในอดีตกับปัจจุบัน
+        </p>
+        <div id="evidence-grid" class="evidence-grid"></div>
+        <div id="evidence-detail" class="animal-detail evidence-detail" hidden></div>
+        <div class="evidence-summary">
+          <h3>สรุปความสัมพันธ์ของหลักฐานทั้ง 5 ประเภท</h3>
+          <div class="evidence-summary-icons" aria-hidden="true">
+            <span title="ฟอสซิล">🦴</span>
+            <span title="กายวิภาคเปรียบเทียบ">🦾</span>
+            <span title="การพัฒนาของตัวอ่อน">🥚</span>
+            <span title="ดีเอ็นเอ">🧬</span>
+            <span title="การกระจายพันธุ์">🌏</span>
+            <span>➡️</span>
+            <span title="ข้อสรุปร่วม">🧭</span>
+          </div>
+          <p>
+            หลักฐานแต่ละประเภทตอบคำถามคนละมุม ฟอสซิลบอกลำดับเวลาว่าสิ่งมีชีวิตเปลี่ยนแปลงเมื่อไร
+            กายวิภาคเปรียบเทียบบอกว่าโครงสร้างร่างกายมาจากแบบแผนเดียวกัน
+            การพัฒนาของตัวอ่อนบอกว่าสัตว์มีกระดูกสันหลังทุกกลุ่มมีจุดเริ่มต้นร่วมกัน
+            ดีเอ็นเอวัดความเป็นญาติได้แม่นยำที่สุด
+            และการกระจายพันธุ์อธิบายว่าเหตุใดสัตว์แต่ละพื้นที่จึงเหมือนหรือต่างกัน
+          </p>
+          <p>
+            ข้อสรุปที่หนักแน่นเกิดขึ้นเมื่อหลักฐานทั้งห้าชี้ไปทางเดียวกัน
+            คือสิ่งมีชีวิตทุกชนิดบนโลกมีบรรพบุรุษร่วมกัน
+            และความหลากหลายในปัจจุบันเกิดจากการเปลี่ยนแปลงที่สะสมต่อเนื่องหลายร้อยล้านปี
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section section-green">
+      <div class="container">
+        <h2 class="section-title">ไทม์ไลน์วิวัฒนาการ</h2>
+        <p class="section-text">
+          เส้นเวลาแนวนอนที่เลื่อนดูได้ ตั้งแต่จุดเริ่มต้นของชีวิตจนถึงปัจจุบัน
+          กดแต่ละยุคเพื่อดูสภาพแวดล้อม การเปลี่ยนแปลงของโลก
+          การสูญพันธุ์ครั้งใหญ่ และสิ่งมีชีวิตกลุ่มสำคัญของยุคนั้น
+        </p>
+        <div id="timeline-row" class="timeline-row"></div>
+        <div id="timeline-detail" class="animal-detail timeline-detail" hidden></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="container">
+        <h2 class="section-title">แบบทดสอบความรู้</h2>
+        <p class="section-text">
+          KNOWLEDGE QUIZ ทดสอบความเข้าใจเรื่องวิวัฒนาการของสัตว์
+          ครอบคลุมวงจรชีวิต หมวดหมู่สัตว์ หลักฐานวิวัฒนาการ ไทม์ไลน์
+          ความเกี่ยวเนื่องอดีตกับปัจจุบัน และการปรับตัวของสิ่งมีชีวิต
+        </p>
+        <div id="quiz-intro" class="quiz-panel">
+          <span class="quiz-intro-icon" aria-hidden="true">🧬</span>
+          <h3 class="quiz-intro-title">คำแนะนำก่อนเริ่มแบบทดสอบ</h3>
+          <ul class="quiz-intro-list">
+            <li>คลังคำถามทั้งหมด <strong><span id="quiz-total-intro"></span> ข้อ</strong> แต่ละรอบสุ่มหยิบ <strong>10 ข้อ</strong></li>
+            <li>ทุกรอบได้คำถามชุดใหม่ <strong>ไม่เกิดคำถามซ้ำ</strong> กับรอบที่เล่นไปแล้ว</li>
+            <li>สุ่มทั้งลำดับคำถามและลำดับตัวเลือกทุกครั้ง</li>
+            <li>ตอบทีละข้อ ย้อนกลับไปแก้ไขคำตอบได้ก่อนส่ง</li>
+            <li>มีระบบจับเวลา แต่ไม่จำกัดเวลาและไม่จำกัดจำนวนรอบ</li>
+            <li>เฉลยพร้อมคำอธิบายจะแสดงหลังกดส่งคำตอบเท่านั้น</li>
+          </ul>
+          <div id="quiz-pool-info" class="quiz-pool-info"></div>
+          <div id="quiz-history-summary" class="quiz-history-summary" hidden></div>
+          <ol id="quiz-history-list" class="quiz-history-list" hidden></ol>
+          <div id="quiz-pool-warning" class="quiz-pool-warning" hidden>
+            <p>⚠ คำถามใหม่ในคลังเหลือ <strong><span id="quiz-pool-left"></span> ข้อ</strong> ซึ่งไม่พอสำหรับรอบถัดไปที่ต้องใช้ 10 ข้อ ระบบจะไม่นำข้อเดิมกลับมาใช้ซ้ำโดยอัตโนมัติ หากต้องการเล่นต่อให้กดปุ่มด้านล่างเพื่อเริ่มต้นใหม่ทั้งหมด</p>
+            <button type="button" id="quiz-reset-pool" class="quiz-reset-button">ล้างประวัติและเริ่มคลังคำถามใหม่</button>
+          </div>
+          <button type="button" id="quiz-start" class="quiz-start-button">🚀 เริ่มทำแบบทดสอบ</button>
+        </div>
+        <div id="quiz-questions" class="quiz-panel" hidden>
+          <div class="quiz-status">
+            <span id="quiz-counter" class="quiz-counter"></span>
+            <span id="quiz-timer" class="quiz-timer"></span>
+          </div>
+          <div class="quiz-progress" role="progressbar" aria-label="ความคืบหน้าการทำแบบทดสอบ">
+            <div id="quiz-progress-bar" class="quiz-progress-bar"></div>
+          </div>
+          <div id="quiz-card"></div>
+          <div class="quiz-nav">
+            <button type="button" id="quiz-prev" class="quiz-nav-button">← ข้อก่อนหน้า</button>
+            <button type="button" id="quiz-next" class="quiz-nav-button">ข้อถัดไป →</button>
+          </div>
+        </div>
+        <div id="quiz-results" class="quiz-panel" hidden></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">เกี่ยวกับเรา</h2>
+        <p class="section-text">
+          EVOLUTION WORLD สร้างขึ้นเพื่อเป็นพิพิธภัณฑ์วิทยาศาสตร์ออนไลน์
+          สำหรับนักเรียนระดับมัธยมปลาย นำเสนอเรื่องวิวัฒนาการของสัตว์
+          ตั้งแต่อดีตจนถึงปัจจุบัน ผ่านข้อมูลที่ถูกต้องทางวิชาการ
+          ภาพประกอบ และกิจกรรมแบบมีส่วนร่วม
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-title">EVOLUTION WORLD</p>
+      <p class="footer-text">พิพิธภัณฑ์วิวัฒนาการสัตว์ออนไลน์สำหรับนักเรียนระดับมัธยมปลาย</p>
+      <p class="footer-copy">&copy; <span id="year">2026</span> EVOLUTION WORLD – วิวัฒนาการของสัตว์ จากอดีตถึงปัจจุบัน</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
