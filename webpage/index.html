@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EVOLUTION WORLD – วิวัฒนาการของสัตว์ จากอดีตถึงปัจจุบัน</title>
   <meta name="description" content="พิพิธภัณฑ์วิวัฒนาการสัตว์ออนไลน์ สำหรับนักเรียนระดับมัธยมปลาย">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Montserrat:wght@600;700;800&family=Prompt:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  >
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -215,6 +221,26 @@
           </div>
         </div>
         <div id="quiz-results" class="quiz-panel" hidden></div>
+        <div id="quiz-library" class="quiz-panel">
+          <h3 class="quiz-library-title">คลังแบบทดสอบทั้ง 7 หมวดสัตว์</h3>
+          <p class="quiz-library-note">
+            รายการแบบทดสอบถูกเก็บไว้ที่เซิร์ฟเวอร์ผ่าน /api/library
+            เพิ่ม ทำเสร็จ หรือลบได้จากด้านล่างนี้
+          </p>
+          <form id="quiz-library-form" class="quiz-library-form">
+            <input
+              type="text"
+              id="quiz-library-title"
+              class="animal-search"
+              placeholder="ชื่อแบบทดสอบ เช่น แบบทดสอบนกเพนกวิน"
+              aria-label="ชื่อแบบทดสอบ"
+            >
+            <select id="quiz-library-category" class="quiz-library-select" aria-label="หมวดหมู่สัตว์"></select>
+            <button type="submit" class="quiz-start-button">เพิ่มแบบทดสอบ</button>
+          </form>
+          <p id="quiz-library-message" class="quiz-library-message" hidden></p>
+          <div id="quiz-library-list" class="quiz-library-list"></div>
+        </div>
       </div>
     </section>
 
